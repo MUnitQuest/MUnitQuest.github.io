@@ -18,8 +18,8 @@ Here we summarize key dates and the competition timeline.
 | <span style="color:#d1d5db">30/09/2026</span>     | <span style="color:#d1d5db">**Algorithm Challenge – Familiarization:** The prediction submission portal closes</span> |
 | <span style="color:#d1d5db">15/10/2026</span>     | <span style="color:#d1d5db">**Double-blind data evaluation completed**</span> |
 | 02/11/2026     | **Algorithm Challenge – Showdown:** Starts by releasing the *MUnitQuest data collection*, prediction submission opens |
-| 31/12/2026     | **Algorithm Challenge – Showdown:** The prediction submission portal (**Isometric** and **Dynamic** tasks) closes (23:59, CET) |
-| 15/01/2027     | **The awards are announced and final leaderboards are published** 🏆 |
+| 15/01/2027     | **Algorithm Challenge – Showdown:** The prediction submission portal (**Isometric** and **Dynamic** tasks) closes (23:59, CET) |
+| 08/02/2027     | **The awards are announced and final leaderboards are published** 🏆 |
 
 </div>
 
